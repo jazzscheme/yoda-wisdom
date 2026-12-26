@@ -239,7 +239,7 @@ Even after fixing quadratic turn compounding, an asymmetry initially appeared:
 
 - **In JazzScheme (Without Cached Knowledge):**
   The model has general Scheme reasoning, but lacks bespoke Jazz AST macros, module forms, and runtime class hierarchies in its weights. The model must:
-  1. Search definitions for the API (`search_definitions`).
+   1. Search code for the API (`grep` or `read`).
   2. Read a sample file to check syntax (`read`).
   3. Write code (`write` or `replace`).
   4. Run tests and repair backtraces (`run_test`).
@@ -269,6 +269,6 @@ Rather than accepting this 3x step exploration penalty as inevitable, Gemini's c
 
 ## 12. Conclusion
 
-JazzScheme is not at an economic disadvantage. In fact, because JazzScheme possesses a live runtime catalog, structural AST navigation (`search_definitions`, `search_references`), and dynamic evaluation (`Ctrl-Enter`), it is fundamentally **better suited** for lean, surgical AI development than languages burdened by heavyweight external vector databases.
+JazzScheme is not at an economic disadvantage. In fact, because JazzScheme possesses a live runtime catalog, fast search tools, and dynamic evaluation (`Ctrl-Enter`), it is fundamentally **better suited** for lean, surgical AI development than languages burdened by heavyweight external vector databases.
 
 By enforcing the **Lisp Baby Steps Principle** and **Turn-Boundary Scaffolding Pruning**, the system delivers infinite cognitive clarity, zero amnesia, and sovereign software craftsmanship for pocket change.

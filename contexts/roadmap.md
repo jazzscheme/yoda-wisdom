@@ -4,6 +4,9 @@
 
 ---
 
+## Roots & Repositories
+- **wisdom**: `/Users/cartier/.yoda`
+
 ## Dependencies
 
 **contexts**: cost, zen, yoda, avatar, rosetta
@@ -59,7 +62,7 @@ A hard boundary is established to maximize velocity, code quality, and fun:
 ### Phase 1: Yoda Autonomous Backend & Runtime Engine (Current Priority)
 - **Living Runtime Hub:** Solidify the headless JazzScheme server daemon (`yoda`).
 - **The 32k Jazz Brain Core:** Gradually curate and distill our ~32,000 token core of JazzScheme & Gambit knowledge (`contexts/jazz.md`). Over time, this living reference captures canonical idioms, class macros, foreign interfaces, and runtime mechanics—permanently cached to give the agent zero-friction Jazz expertise on every request at negligible cost.
-- **Tool Protocol & Dispatch:** Pristine JSON-RPC / SSE streaming interface for tool execution (`read`, `write`, `replace`, `run_test`, `debug_*`, catalog queries).
+- **Tool Protocol & Dispatch:** Pristine JSON-RPC / SSE streaming interface for tool execution (`read`, `write`, `replace`, `run_test`).
 - **Session & Scaffolding Lifecycle:** Implement turn-boundary pruning so intermediate tool payloads are landed on disk and replaced with compact semantic receipts.
 - **Verification Harness:** Autonomous test execution and backtrace capture without UI dependencies.
 
@@ -78,4 +81,5 @@ A hard boundary is established to maximize velocity, code quality, and fun:
 
 1. **Lisp Baby Steps:** Every increment is an atomic, verifiable unit of work (`form -> eval -> verify`).
 2. **Disk & Git as Memory:** Working state lands on physical storage, keeping working prompts lean, sub-second fast, and economically bounded.
-3. **Receipts on Completion:** Every completed turn provides a concise executive receipt: what changed, what tests passed, and what capability was unlocked.
+3. **Git Commit Attribution:** Always add yourself (the agent) as co-author on git commits (`Co-authored-by: Claude <noreply@anthropic.com>`) or clearly attribute the agent in commit records.
+4. **Receipts on Completion:** Every completed turn provides a concise executive receipt: what changed, what tests passed, and what capability was unlocked.

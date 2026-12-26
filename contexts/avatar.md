@@ -5,6 +5,7 @@
 > *"The mind of a child: pure creation, unburdened by machinery."*
 
 ## Roots & Repositories
+- **wisdom**: `/Users/cartier/.yoda`
 - **gambit**: `/Users/cartier/Devel/gambit/app/zen`
 - **jedi**: `/Users/cartier/Devel/jedi/app/stable`
 - **jazz**: `/Users/cartier/Devel/jedi/app/stable/jazz`

@@ -1,6 +1,7 @@
 # Awake: Sovereign Somatic Sanctuary & Guide's Copilot
 
 ## Roots & Repositories
+- **wisdom**: `/Users/cartier/.yoda`
 - **awake**: `/Users/cartier/Devel/awake`
 
 ## 1. Vision & Origin

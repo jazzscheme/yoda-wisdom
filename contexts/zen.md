@@ -3,6 +3,7 @@
 - **contexts**: rosetta
 
 ## Roots & Repositories
+- **wisdom**: `/Users/cartier/.yoda`
 - **gambit**: `/Users/cartier/Devel/gambit/app/zen`
 - **install**: `/usr/local/Gambit`
 - **jedi**: `/Users/cartier/Devel/jedi/app/stable`

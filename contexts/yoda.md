@@ -7,6 +7,7 @@
 > — Master Yoda
 
 ## Roots & Repositories
+- **wisdom**: `/Users/cartier/.yoda`
 - **gambit**: `/Users/cartier/Devel/gambit/app/zen`
 - **yoda**: `/Users/cartier/Devel/yoda/app/stable`
 - **jazz**: `/Users/cartier/Devel/yoda/app/stable/jazz`
