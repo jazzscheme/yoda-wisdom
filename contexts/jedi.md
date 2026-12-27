@@ -4,7 +4,8 @@
 - **references**: cost
 
 ## Roots & Repositories
-- **jazz**: `/Users/cartier/Devel/jedi/app/stable/jazz`
+- **jedi**: `/Users/cartier/Devel/jedi/app/work`
+- **jazz**: `/Users/cartier/Devel/jedi/app/work/jazz`
 
 ## Core Philosophy: The Pair Programming Principle
 The north star of Jedi's AI integration is **true interactive pair programming**. It must feel like a thoughtful collaborator is sitting right next to you at the desk:

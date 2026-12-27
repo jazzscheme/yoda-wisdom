@@ -7,8 +7,8 @@
 ## Roots & Repositories
 - **wisdom**: `/Users/cartier/.yoda`
 - **gambit**: `/Users/cartier/Devel/gambit/app/zen`
-- **jedi**: `/Users/cartier/Devel/jedi/app/stable`
-- **jazz**: `/Users/cartier/Devel/jedi/app/stable/jazz`
+- **jedi**: `/Users/cartier/Devel/jedi/app/work`
+- **jazz**: `/Users/cartier/Devel/jedi/app/work/jazz`
 - **zen**: `/Users/cartier/Devel/zen/app/stable`
 - **avatar**: `/Users/cartier/Devel/avatar`
 - **awake**: `/Users/cartier/Devel/awake`
