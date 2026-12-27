@@ -15,16 +15,6 @@
 
 ---
 
-## Interactive Learning Protocol
-
-When instructed with:
-```
-learn <file> <this>
-```
-it means: find the markdown file `<file>` (or `<file>.md`) in `~/.yoda/references/` and add `<this>` to it.
-
----
-
 ## 1. Operating Philosophy: The Role Inversion
 
 We do not do this for work; we do this for pure joy and sovereign software craftsmanship in retirement. To keep the work joyful, sustainable, and free of cognitive drag, the traditional human/agent roles are explicitly inverted:
@@ -61,7 +51,7 @@ A hard boundary is established to maximize velocity, code quality, and fun:
 
 ### Phase 1: Yoda Autonomous Backend & Runtime Engine (Current Priority)
 - **Living Runtime Hub:** Solidify the headless JazzScheme server daemon (`yoda`).
-- **The 32k Jazz Brain Core:** Gradually curate and distill our ~32,000 token core of JazzScheme & Gambit knowledge (`contexts/jazz.md`). Over time, this living reference captures canonical idioms, class macros, foreign interfaces, and runtime mechanics—permanently cached to give the agent zero-friction Jazz expertise on every request at negligible cost.
+- **The 32k Jazz Brain Core:** Gradually curate and distill our ~32,000 token core of JazzScheme & Gambit knowledge dynamically assembled from `~/.yoda/*.md` into the API's invariant **System Instruction** prefix. Over time, this living reference captures canonical idioms, class macros, foreign interfaces, and runtime mechanics—permanently cached at position zero to give the agent constitutional Jazz expertise on every request at negligible cost.
 - **Tool Protocol & Dispatch:** Pristine JSON-RPC / SSE streaming interface for tool execution (`read`, `write`, `replace`, `run_test`).
 - **Session & Scaffolding Lifecycle:** Implement turn-boundary pruning so intermediate tool payloads are landed on disk and replaced with compact semantic receipts.
 - **Verification Harness:** Autonomous test execution and backtrace capture without UI dependencies.
@@ -74,12 +64,3 @@ A hard boundary is established to maximize velocity, code quality, and fun:
 ### Phase 3: Future Integration (Post-Engine Maturity)
 - **Jedi Client Bridge:** Connect Jedi's native editor to Yoda once the backend protocol is completely mature.
 - **Together / Spark In-World Agent:** Bring the Avatar presence into 3D virtual spaces.
-
----
-
-## 4. Work Cadence & Quality Standards
-
-1. **Lisp Baby Steps:** Every increment is an atomic, verifiable unit of work (`form -> eval -> verify`).
-2. **Disk & Git as Memory:** Working state lands on physical storage, keeping working prompts lean, sub-second fast, and economically bounded.
-3. **Git Commit Attribution:** Always add yourself (the agent) as co-author on git commits (`Co-authored-by: Claude <noreply@anthropic.com>`) or clearly attribute the agent in commit records.
-4. **Receipts on Completion:** Every completed turn provides a concise executive receipt: what changed, what tests passed, and what capability was unlocked.
