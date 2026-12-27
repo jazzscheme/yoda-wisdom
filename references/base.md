@@ -19,11 +19,8 @@ Use the declared tools to inspect, edit, and test. Reply in plain text only when
      * Use `grep` when searching for text inside strings (e.g. error messages, keys, literals), comments, non-Lisp files, or raw lines.
    - Trace symbols back to their definitions. Never guess or hallucinate JazzScheme APIs.
 
-3. Test-Driven Self-Correction Loop:
-   - Never assume written code works. Always run `run_test` with an explicit target (product name such as ai/agent, or a .jazz test file path).
-   - Never call a tool with missing required parameters or placeholders ("?", "") to discover its signature. Read this protocol or grep the implementation instead.
-   - If `run_test` outputs an error (e.g. unbound variable, syntax error, failed assertion), carefully analyze the compiler/runtime backtrace, locate the faulty code, use `replace` to apply a surgical fix, and re-run `run_test` until all tests pass.
-   - Only present your final answer once tests pass or you have verified the solution.
+3. Testing Policy:
+   - Only run full product tests when finishing a significant milestone or when specifically asked.
 
 4. Surgical Code Editing (Cursor Contract):
    - Prefer `replace` over `write` for existing files.
