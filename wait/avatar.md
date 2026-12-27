@@ -92,3 +92,24 @@ Avatar communicates with the headless **Yoda** daemon over a local WebSocket usi
 - **Awake** is the sacred sanctuary dedicated exclusively to somatic inquiry, shadow work, nondual presence, and personal holding with Barbara.
 - **Avatar** is dedicated entirely to creative technical partnership, software craftsmanship, autonomous reasoning, and world building.
 - Their codebases share architectural DNA and beauty, but their living containers remain completely separate.
+
+---
+
+## 5. Ergonomic Philosophy: The Cockpit vs. The Veranda
+
+Experience with Jedi's native agent console revealed a profound ergonomic insight: the raw, uniform simplicity of text on a white background—relaxing green for user questions, calm blue for companion answers, and quiet gray for tool scaffolding, with zero bold/italic noise, zero cards, and zero layout shifts—delivers an extraordinarily deep, distraction-free creative calm.
+
+Avatar honors this discovery not by imitating a monospace terminal, but by complementing it as a distinctly different cognitive mode:
+
+### Two Sovereign Modalities
+- **The Cockpit (Jedi Agent Console):**
+  - *Cognitive Mode:* In-the-weeds engineering, surgical code edits, compiler feedback, high-density focus.
+  - *Aesthetic:* Monospace uniformity, semantic three-color stream (green / blue / gray), zero visual borders, zero layout reflows, instant keyboard flow.
+- **The Veranda (Avatar):**
+  - *Cognitive Mode:* Architectural reflection, stepping back from the buffers, conversational pairing on a laptop from the couch, exploring concepts before touching disk.
+  - *Aesthetic:* Washi paper atmosphere, generous whitespace, calm typography, reading-first cadence.
+
+### Design Principles for Avatar's Evolution
+1. **Subtractive Restraint over Web Complexity:** Never become a dashboard. Avoid widget clutter, multi-button toolbars, or speculative sidebars. Avatar is an open reading journal, not a control panel.
+2. **Semantic Color Honesty:** Translate Jedi's calming color discipline into the washi palette—grounded forest green for user intent, serene slate-blue for companion reflections, and quiet pebble-gray for tool executions.
+3. **The Power of Having Both:** Rather than choosing between them, the developer enjoys both: the intense, zero-friction cockpit inside the native workshop, and the spacious, reflective veranda whenever stepping back to think.

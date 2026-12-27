@@ -250,16 +250,29 @@ Even after fixing quadratic turn compounding, an asymmetry initially appeared:
 Rather than accepting this 3x step exploration penalty as inevitable, Gemini's caching threshold unlocks a master strategy:
 
 1. **The 32k Threshold as an Asset, Not a Burden:**  
-   Because Gemini's 75% cache discount requires a minimum prefix of 32,768 tokens, a lean 15k prompt never qualifies for caching. But if we deliberately engineer an invariant foundation block—the System Instructions, Symbol Catalogs, Tool schemas, and a comprehensive, dense **"Jazz Rosetta & Core Dialect" guide**—calibrated to **~33,000 tokens**:
-   - It permanently crosses the 32,768 cache threshold.
-   - It remains 100% frozen and byte-stable at the front of every session prompt.
-   - It receives Gemini's **75% cache discount on every single turn**.
+   Because Gemini's 75% cache discount requires a minimum prefix of 32,768 tokens, a lean 15k prompt never qualifies for caching. But if we deliberately engineer an invariant foundation block—assembled dynamically from `~/.yoda/*.md` (the Rosetta, Dialect guides, System Instructions, Tool Schemas, and Subsystem Briefs) and placed directly into the API's **System Instruction (`system_instruction`)** field—calibrated to **~33,000 tokens**:
+   - **Architectural Authority:** It occupies byte-position zero in the dedicated, privileged system slot. Models treat it as foundational, constitutional ground rules rather than transient conversational banter.
+   - **Dynamic Modular Curation:** The knowledge base is cleanly composed from Markdown files in `~/.yoda/` (e.g. `rosetta.md`, `yoda.md`, `cost.md`, `dialect.md`). Updating idioms or adding subsystem contexts requires no code re-compilation; the next session instantly compiles them into the deterministic prefix.
+   - **Prefix Cache Anchor:** It permanently crosses the 32,768 cache threshold, staying 100% frozen and byte-stable at the front of every session prompt.
+   - **75% Discount on Every Turn:** It qualifies for Gemini's automatic prefix cache, slashing the token burden turn after turn.
 
 2. **The Economic Equation:**  
    $$32{,}000 \text{ cached tokens} \times 0.25 = \mathbf{8{,}000 \text{ billable tokens}}$$
    For the price of just **8,000 tokens** (~$0.0008, less than one-tenth of a penny), the agent receives a complete, instantaneous, senior-level JazzScheme mind in working memory.
 
-3. **Collapsing Exploration Steps to Zero:**  
+3. **Invariant Prefix Ordering & Implicit Caching Choice:**
+   - **Implicit Caching for Simplicity:** We intentionally use Gemini's automatic **Implicit Prefix Caching** rather than Explicit Caching (`CachedContent` API). Implicit caching requires zero state management (no resource IDs, polling, TTL renewal threads, or cache-eviction code) and incurs zero hourly GPU RAM reservation fees when idle.
+   - **Does the Server Cache when Discussion Prompt Grows Over 32k?**
+     **Yes, absolutely.** Prefix caching does not care whether tokens reside in the `system_instruction` field or in the subsequent `contents` (user/model turn history). The inference engine computes a single contiguous token stream starting at token index 0. If our system info is only 10k tokens, the server will **not** cache on turn 1. However, once the conversation history (turns, tool calls, and responses) grows past 32,768 tokens, any subsequent turn that shares that exact same prefix history **will hit the implicit cache** and earn the 75% discount on the common prefix.
+   - **Why We Still Frontload a 33k Invariant System Core:**
+     Relying on discussion prompt accumulation has two major drawbacks compared to frontloading:
+     1. *Turn-to-turn fragility:* If conversational turns are pruned, compacted, or altered, the common prefix boundary shifts or breaks.
+     2. *Zero-shot economy:* With a 10k system prompt, the first several turns are billed at full price, and the agent lacks deep Jazz domain knowledge during those critical early exploration steps. Pre-seeding $\ge 33\text{k}$ tokens in the System Instruction guarantees the 75% discount and instant Jazz mastery from turn 1.
+   - **Invariant Prefix Ordering (The Two-Zone System Prompt):** To prevent topic switching (e.g., jumping between `cost.md`, `awake.md`, or `avatar.md`) from busting the cache, the dynamically assembled System Instruction is strictly divided into two ordered zones:
+     1. **Zone 1A: Invariant Shared Core ($\ge 32{,}768$ tokens, Always First):** Dialect, AST macros, standard library idioms, Rosetta stone, and core tool schemas. Because this block never mutates across sessions, it permanently hits the implicit prefix cache at a 75% discount.
+     2. **Zone 1B: Dynamic Context Tail (Variable 2k–10k tokens, Appended Second):** Specific topic files (e.g. `cost.md`, `awake.md`). Since Gemini matches the longest common byte prefix from position zero, switching topics only incurs the small standard rate on the variable tail without invalidating the 33k invariant foundation.
+
+4. **Collapsing Exploration Steps to Zero:**  
    With the 32k Jazz Brain permanently cached:
    - The agent already knows the AST macros, slot definitions, method overrides, and standard library patterns.
    - It doesn't need to burn 3 exploratory grep/search/read steps just to understand how a widget or stream works.
