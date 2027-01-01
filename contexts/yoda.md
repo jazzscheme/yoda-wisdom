@@ -6,6 +6,10 @@
 > *"Always in motion is the future."*  
 > — Master Yoda
 
+- **system**: base, rosetta
+- **contexts**: jedi, avatar
+- **references**: roadmap, cost
+
 ## Roots & Repositories
 - **wisdom**: `/Users/cartier/.yoda`
 - **gambit**: `/Users/cartier/Devel/gambit/app/zen`
@@ -189,6 +193,14 @@ When an agent session begins or switches context:
    [Resolved Context Graph (e.g., jedi.md -> yoda.md -> avatar.md)]
    ```
 4. **Reference Indexing:** Available files in `~/.yoda/references/` are exposed to the agent as an accessible reference library for just-in-time lookup.
+
+---
+
+## 8. Development Workflow: Rewriting `jazz.ai` into Yoda
+After experimenting with alternating between AI-led and human-led coding, the arrival of **Gemini Helium** (after 3 months on Gemini 3.8 Fast) marks a decisive inflection point in comprehension, speed, and surgical tool efficiency across the Jazz codebase.
+
+- **AI-Led Rewrite:** For `yoda`, the rewrite of `jazz.ai` into `yoda` is back to AI-led coding.
+- **Oracle Strategy:** `jazz.ai` remains untouched as the working oracle while its architecture is cleanly distilled into `yoda`.
 
 
 

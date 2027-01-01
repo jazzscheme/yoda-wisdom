@@ -257,7 +257,7 @@ Rather than accepting this 3x step exploration penalty as inevitable, Gemini's c
    - **75% Discount on Every Turn:** It qualifies for Gemini's automatic prefix cache, slashing the token burden turn after turn.
 
 2. **The Economic Equation:**  
-   $$32{,}000 \text{ cached tokens} \times 0.25 = \mathbf{8{,}000 \text{ billable tokens}}$$
+   32,000 cached tokens x 0.25 = 8,000 billable tokens
    For the price of just **8,000 tokens** (~$0.0008, less than one-tenth of a penny), the agent receives a complete, instantaneous, senior-level JazzScheme mind in working memory.
 
 3. **Invariant Prefix Ordering & Implicit Caching Choice:**
@@ -267,9 +267,9 @@ Rather than accepting this 3x step exploration penalty as inevitable, Gemini's c
    - **Why We Still Frontload a 33k Invariant System Core:**
      Relying on discussion prompt accumulation has two major drawbacks compared to frontloading:
      1. *Turn-to-turn fragility:* If conversational turns are pruned, compacted, or altered, the common prefix boundary shifts or breaks.
-     2. *Zero-shot economy:* With a 10k system prompt, the first several turns are billed at full price, and the agent lacks deep Jazz domain knowledge during those critical early exploration steps. Pre-seeding $\ge 33\text{k}$ tokens in the System Instruction guarantees the 75% discount and instant Jazz mastery from turn 1.
+     2. *Zero-shot economy:* With a 10k system prompt, the first several turns are billed at full price, and the agent lacks deep Jazz domain knowledge during those critical early exploration steps. Pre-seeding >= 33k tokens in the System Instruction guarantees the 75% discount and instant Jazz mastery from turn 1.
    - **Invariant Prefix Ordering (The Two-Zone System Prompt):** To prevent topic switching (e.g., jumping between `cost.md`, `awake.md`, or `avatar.md`) from busting the cache, the dynamically assembled System Instruction is strictly divided into two ordered zones:
-     1. **Zone 1A: Invariant Shared Core ($\ge 32{,}768$ tokens, Always First):** Dialect, AST macros, standard library idioms, Rosetta stone, and core tool schemas. Because this block never mutates across sessions, it permanently hits the implicit prefix cache at a 75% discount.
+     1. **Zone 1A: Invariant Shared Core (>= 32,768 tokens, Always First):** Dialect, AST macros, standard library idioms, Rosetta stone, and core tool schemas. Because this block never mutates across sessions, it permanently hits the implicit prefix cache at a 75% discount.
      2. **Zone 1B: Dynamic Context Tail (Variable 2k–10k tokens, Appended Second):** Specific topic files (e.g. `cost.md`, `awake.md`). Since Gemini matches the longest common byte prefix from position zero, switching topics only incurs the small standard rate on the variable tail without invalidating the 33k invariant foundation.
 
 4. **Collapsing Exploration Steps to Zero:**  
@@ -280,7 +280,17 @@ Rather than accepting this 3x step exploration penalty as inevitable, Gemini's c
 
 ---
 
-## 12. Conclusion
+## 12. The Gemini Helium Shift
+
+Moving from Gemini 3.8 Fast to **Gemini Helium** fundamentally transforms the cost and ergonomics equation laid out above:
+
+- **Implicit Prefix Caching (Unlimited at 5% Cost):** With Helium's implicit prefix caching reported as unlimited and billed at **5% of standard input cost** (a 95% discount, compared to the previous 75% discount / 25% cost), keeping a rich, byte-stable system prefix (such as `rosetta` + `all.md`) is effectively free per turn.
+- **Drastically Fewer Tool Calls:** Beyond raw cache pricing, Helium's architectural understanding and precision collapse exploratory wandering. It goes straight to the needed definition in a fraction of the steps required by 3.8 Fast, eliminating the exploration tax and context bloat at the source.
+- **Deferred Micro-Optimization:** With both caching economics and step efficiency transformed, aggressive token-pruning and threshold micromanagement can take a back seat for now and be revisited only if real-world usage calls for it.
+
+---
+
+## 13. Conclusion
 
 JazzScheme is not at an economic disadvantage. In fact, because JazzScheme possesses a live runtime catalog, fast search tools, and dynamic evaluation (`Ctrl-Enter`), it is fundamentally **better suited** for lean, surgical AI development than languages burdened by heavyweight external vector databases.
 

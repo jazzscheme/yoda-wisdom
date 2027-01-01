@@ -31,26 +31,32 @@ We do not do this for work; we do this for pure joy and sovereign software craft
 
 ---
 
-## 2. Strategic Focus: 100% Avatar & Yoda (Zero Jedi UI)
+## 2. Strategic Focus: The Clean Rewrite (From jazz.ai to yoda.ai)
 
-A hard boundary is established to maximize velocity, code quality, and fun:
+### The Genesis: Exploratory Spike vs. Sovereign Engine
+- **`jazz.ai` was the reconnaissance expedition:** All the prior work in `jazz.ai` served to explore the Jedi AI integration landscape, uncover technical boundaries, experiment with provider protocols, and prototype tool integration patterns.
+- **`yoda.ai` is the clean, sovereign rewrite:** Having charted the terrain, we now discard exploratory debt and begin a clean, from-scratch porting and distillation into `yoda.ai`.
+- **Baby Step by Baby Step:** We proceed incrementally—understanding, grokking, designing, and testing each piece collaboratively. You direct and clarify; I inspect, craft, compile, and verify. No rushed giant leaps, no unexamined copy-pasting. Every layer in `yoda.ai` is understood, elegant, and rock-solid before moving forward.
+- **The Atlas-Only Inversion Experiment:** In the initial rewrite into `yoda.ai`, strip away the brute-force primitives entirely—no `grep`, no `locate`, no `list_directory`, no flat text scanning. Give the agent access *only* to the Atlas cartographic tools (`atlas_projects`, `atlas_packages`, `atlas_modules`, `atlas_sections`, `atlas_signatures`, `atlas_read_definition`, etc.) and observe how purely structural, cartographic navigation performs.
+- **No Premature Abstraction — Gemini First:** Avoid over-engineering multi-provider abstractions early. Build and optimize directly and unreservedly for **Gemini** (the best AI!). Leverage its unique strengths—such as native implicit 32k prefix caching, thinking level controls, and high-speed streaming—without contorting the architecture to satisfy hypothetical provider quirks before Gemini is pristine and humming.
 
-### Why Avatar & Yoda First?
-1. **Clean Functional Domain:** 
-   - **Yoda** is a headless JazzScheme server daemon: clean functional Scheme, HTTP/SSE protocol handling, tool dispatching, catalog queries, and runtime diagnosis.
-   - **Avatar** is a clean companion interface and client runtime.
-   - This architecture avoids complex GUI state trees and is where high-leverage functional programming shines.
+### 100% Avatar & Yoda (Zero Jedi UI Distractions)
+1. **Clean Functional Domain:**
+   - **Yoda (`yoda.ai` / backend):** Headless JazzScheme daemon: pristine Scheme, HTTP/SSE protocol handling, tool dispatching, catalog queries, and live runtime diagnosis.
+   - **Avatar (`avatar`):** Clean companion interface and client runtime.
+   - Decoupled from GUI complexities—this is where high-leverage functional craftsmanship shines.
 2. **Zero Jedi UI Distractions:**
-   - No Jedi agent UI integration work.
-   - Jedi possesses a rich, 25-year-old native Cocoa/Jazz GUI hierarchy (views, event dispatching, layout managers, drawing hooks) that demands excessive context overhead.
-   - Building and perfecting Yoda and Avatar first creates a decoupled, rock-solid AI backend that can effortlessly connect to Jedi (or any interface) later.
+   - No Jedi agent UI integration work during this phase.
+   - Jedi possesses a rich, 25-year-old native Cocoa/Jazz GUI hierarchy that demands excessive cognitive and context overhead.
+   - By rewriting and perfecting `yoda.ai` and Avatar from scratch first, we produce an autonomous, decoupled AI engine that can effortlessly connect to Jedi (or any other interface) when ready.
 
 ---
 
 ## 3. Core Roadmap Milestones
 
-### Phase 1: Yoda Autonomous Backend & Runtime Engine (Current Priority)
+### Phase 1: Yoda Autonomous Backend & Runtime Engine (Current Priority: jazz.ai -> yoda.ai)
 - **Living Runtime Hub:** Solidify the headless JazzScheme server daemon (`yoda`).
+- **Clean Step-by-Step Porting:** Systematically extract, understand, and rewrite proven capabilities from `jazz.ai` into `yoda.ai` without inheriting historical baggage or exploratory prototypes.
 - **The 32k Jazz Brain Core:** Gradually curate and distill our ~32,000 token core of JazzScheme & Gambit knowledge dynamically assembled from `~/.yoda/*.md` into the API's invariant **System Instruction** prefix. Over time, this living reference captures canonical idioms, class macros, foreign interfaces, and runtime mechanics—permanently cached at position zero to give the agent constitutional Jazz expertise on every request at negligible cost.
 - **Tool Protocol & Dispatch:** Pristine JSON-RPC / SSE streaming interface for tool execution (`read`, `write`, `replace`, `run_test`).
 - **Session & Scaffolding Lifecycle:** Implement turn-boundary pruning so intermediate tool payloads are landed on disk and replaced with compact semantic receipts.

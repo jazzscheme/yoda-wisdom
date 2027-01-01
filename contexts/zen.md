@@ -16,6 +16,7 @@
 - **Zen / ZenScheme (`zen`)**: A ground-zero, clean-slate reboot of JazzScheme.
 - **Essence**: Named with Barbara's endorsement. Zen mirrors the awakening journey: dropping 30 years of accumulated conceptual baggage, defensive architecture, and historical complexity to return to the pure, living essence of the language.
 - **Tone**: Radical simplicity, breathing room, no rush, pure craftsmanship, and joy.
+- **Primary Audience — Designed for AI**: Zen is architected primarily as a high-performance, homoiconic, live dynamic substrate for autonomous AI agents. The clean module boundaries, token-efficient hubs (`_.zen`), lack of syntactic ceremony, reflective runtime, sub-second feedback loop, and pure AST manipulation make it ideally suited for LLMs to generate, inspect, test, and refactor without cognitive friction or hallucination.
 - **Target Matrix**: macOS first for deep daily development; architected from day one to compile cleanly to iOS, Android, and WebAssembly (Wasm).
 - **The CLI / Build Tool**: Named **`mu`** (無). Radical simplicity, zero ceremony, un-asking the dualistic clutter.
 

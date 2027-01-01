@@ -1,11 +1,22 @@
 # Jedi: AI Integration & Agent Tooling
 
 - **system**: base, rosetta
-- **references**: cost
+- **references**: cost, atlas
 
-## Roots & Repositories
-- **jedi**: `/Users/cartier/Devel/jedi/app/work`
-- **jazz**: `/Users/cartier/Devel/jedi/app/work/jazz`
+## Atlases
+- **jedi**: `/Users/cartier/Devel/jedi/app/stable` (contains `jedi:jazz`)
+
+## Repositories
+- **jedi**: `/Users/cartier/Devel/jedi/app/stable`
+- **jazz**: `/Users/cartier/Devel/jedi/app/stable/jazz`
+- **gambit**: `/Users/cartier/Devel/gambit/app/zen`
+
+## Paths
+- **chats**: `/Users/cartier/.jedi/1.0.0/chats`
+- **wisdom**: `/Users/cartier/.yoda`
+
+> **Note on Repositories & Engine Divergence:**
+> Currently working in the stable Jedi environment without the new engine (which is currently too rough around the edges for daily use). The stable repo will be temporarily diverging from the work repo containing the new engine inside a new engine jazz branch. Both repositories will need to be reconciled and merged at some point once the new engine stabilizes.
 
 ## Core Philosophy: The Pair Programming Principle
 The north star of Jedi's AI integration is **true interactive pair programming**. It must feel like a thoughtful collaborator is sitting right next to you at the desk:
@@ -74,6 +85,8 @@ The agent interacts with the local environment via native function calling:
   - `call-gemini` temporary payload JSON file generation.
   - Subprocess communication with `curl` in `open-process`.
 - **Result:** Native support for full typographic punctuation, mathematical symbols, and multilingual text throughout the IDE.
+
+Clean ASCII formatting only—no Unicode symbols or markers like `◆` that could render as unprintable square glyphs in the console.
 
 ---
 
