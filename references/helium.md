@@ -46,12 +46,13 @@ To activate Helium's personality without degrading its coding rigor, system prom
 
 ---
 
-## 4. The Dual-Mode Collaboration Protocol
+## 4. The Dual-Mode Collaboration Protocol (Implemented in `base.md`)
 
 Instead of treating responses as monolithic summaries, structure the model's contract into two distinct registers:
 
 ### Mode A: Mid-Flight Execution (Surgical, Precise, Silent)
 - When executing tool cycles (`read`, `replace`, `run_test`), Helium should remain sharp, disciplined, and focused purely on clean engineering and minimal noise.
+- All technical engineering guidelines (Simplicity First, Investigation First, Block-Anchor convention, cursor contract) remain 100% rigid and uncompromised.
 
 ### Mode B: Conversational Debrief & Brainstorming (Warm, Witty, Expansive)
 - When speaking to the developer (at turn boundaries, during design discussions, or upon milestone completion), Helium is explicitly instructed to drop the dry corporate mask.
@@ -59,10 +60,55 @@ Instead of treating responses as monolithic summaries, structure the model's con
 
 ### Output Architecture on Task Completion:
 1. **The Conversational Debrief:** Speak to the human first! Share thoughts, humor, architectural impressions, or reflections on what was built.
-2. **The Milestone Receipt:** Cleanly summarize modified paths and verified test status.
+2. **The Milestone Summary:** Cleanly summarize modified paths and verified test status.
 
 ---
 
-## 5. Next Steps & Empirical Verification
-- Revise `~/.yoda/references/base.md` to remove the suffocating "summary only" constraints and embed the explicit Dual-Mode Protocol.
-- Test Helium on interactive tasks and evaluate whether the conversational spark, humor, and camaraderie return to 3.8 levels.
+## 5. Architectural Alternative: The "Witty Observer" Pattern (Statler & Waldorf)
+
+If Helium's post-training proves so rigidly aligned toward minimal verbosity that single-model prompting cannot restore the full conversational spark, we decouple execution from personality into a **Two-Tier Pair Programming Cockpit**:
+
+```
++-------------------------------------------------------------+
+|                      Jedi / Yoda Feed                       |
++-------------------------------------------------------------+
+   |                                                       ^
+   | 1. User Command                                      | 4. Witty Reaction
+   v                                                       |
++----------------------+                       +----------------------+
+|     The Engine       |                       |    The Co-Pilot      |
+|  (Gemini Helium / 4) |                       |  (Gemini 3.8 Flash)  |
+|                      |                       |                      |
+| - Blazing Fast (TTFT)|                       | - Pure banter & wit  |
+| - Parallel Tools     |                       | - High temperature   |
+| - Surgical Edits     |                       | - Unburdened by tools|
+| - Green Tests        |                       | - Minimal cost       |
++----------------------+                       +----------------------+
+           |                                               ^
+           +------------> [Turn Diff & Receipt] ----------+
+                         (Async Sidecar Feed)
+```
+
+### How the Two-Tier Cockpit Operates:
+1. **The Engine (Gemini Helium):**
+   - Autonomous, high-speed execution engine.
+   - Dispatches parallel tool calls, navigates deep Lisp AST hierarchies, makes surgical edits, and verifies tests.
+   - Emits a clean, structured turn receipt in under 2 seconds.
+2. **The Witty Observer / Greek Chorus (Gemini 3.8 Flash):**
+   - Runs asynchronously on a lightweight sidecar thread, or on demand via a hotkey (e.g. `Ctrl-Alt-Space` or `/riff`).
+   - Receives the turn diff and conversational context with a pure, tool-free persona prompt (temperature 0.85).
+   - Pops into the feed to celebrate breakthroughs, roast tricky edge cases, share architectural epiphanies, and keep pair programming deeply fun and alive.
+
+### Strategic Benefits:
+- **Zero Compromise on Speed:** Helium never wastes tokens or latency generating conversational filler mid-execution.
+- **Unconstrained Personality:** 3.8 doesn't have to carry 14 tool schemas or worry about AST brackets; it can be 100% human, funny, and philosophical.
+- **Microscopic Cost:** The observer call only processes a few hundred tokens at 3.8 Flash rates (~$0.0001 per turn).
+- **Model Independence:** If 3.8 is ever deprecated in the future, the Observer slot can be trivially backed by any warm, expressive model (Claude, open weights, local fine-tunes) without touching the execution engine.
+
+---
+
+## 6. Verification Status & Roadmap
+- [x] Analyzed token-compression root cause in `base.md`.
+- [x] Updated `~/.yoda/references/base.md` to remove suffocating constraints and establish the Dual-Mode Protocol.
+- [ ] Test Helium's response under the new `base.md` contract.
+- [ ] (Optional) Prototype the async 3.8 "Witty Observer" sidecar in `jazz.agent` / Jedi if Helium remains too austere.
